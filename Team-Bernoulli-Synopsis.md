@@ -5,4 +5,4 @@ Team Bernoulli is client-side web development with core skills in HTML, CSS, and
 ## Motto
 
 ## Mission
-Team Bernoulli is a client-side swiss army knife, able to be engaged 
+Team Bernoulli is a client-side swiss army knife able to be plugged into any project at The Nerdery.
