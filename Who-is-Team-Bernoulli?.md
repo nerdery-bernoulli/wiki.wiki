@@ -10,6 +10,7 @@ Team Bernoulli will be the best client-side development team at The Nerdery, adm
 ## Principles
 
 ### Hold Ourselves to a High Standard
+Bernoullians are proud of their abilities and hold themselves to the highest standard. We love our QA engineers, because they assure that the work we create is free of defects. When we have ideas for how a project can be improved, we make it happen.
 
 ### We Take Ownership of our Work
 
@@ -19,3 +20,5 @@ Team Bernoulli will be the best client-side development team at The Nerdery, adm
 ### Not Afraid to Color Outside the Lines
 
 ### Humble Enough to Help and Be Helped
+
+### Dedicated Members of our Community
