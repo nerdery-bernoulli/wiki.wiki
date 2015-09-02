@@ -7,7 +7,7 @@ Team Bernoulli is client-side web development with core skills in HTML, CSS, and
 ## Mission
 
 ## Vision
-Team Bernoulli will be the best client-side development team at the Nerdery, admired for their innovation, creativity, teamwork, and customer service excellence.
+Team Bernoulli will be the best client-side development team at the Nerdery, admired for their excellence in innovation, creativity, teamwork, and customer service.
 
 ## Principles
 // Section for a more in depth exploration of the principles that drive us.
