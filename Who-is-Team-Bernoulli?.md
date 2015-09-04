@@ -10,7 +10,7 @@ Team Bernoulli will be the best client-side development team at The Nerdery, adm
 ## Principles
 
 ### Hold Ourselves to a High Standard
-Bernoullians are proud of their abilities and hold themselves to the highest standard. We love our QA engineers, because they assure that the work we create is free of defects. When we have ideas for how a project can be improved, we make it happen.
+Bernoullians are damn good at what they do, and are proud of their abilities. We love our QA engineers, because they assure that the work we create is free of defects. But, we constantly revisit and refactor our work to make it as mistake free as possible. We thirst for excellence beyond code too. When we have ideas for how a project can be improved, we make it happen.
 
 ### Idealistic but Realistic
 We have strong opinions about our principles and the standards our work must reach, but we are also realistic about our business.  As engineers, we are inventors of time, using our resourcefulness and creativity to accomplish more with less.
@@ -21,7 +21,8 @@ Bernoullians take ownership of their projects. We don't jump into projects, whip
 ### Driven by Curiosity and Insatiable Desire to Improve
 One of the things that drew a Bernoullian to this industry its fast pace and infinite learning possibilities. They stay current on development, and learn new things they think are worthwhile. They aren't bandwagoners though, and look at the newest shiny with a critical eye.  Bernoullians likes to try it themselves and make up their own minds.
  
-### Humble Enough to Help and Be Helped
+### Collaboration
+A Bernoullian refuses to be siloed, and makes opportunities to work with their teammates. They are able to admit that they don't know everything, and seek out help when they need it. And if a teammate is in need? We're here to help, not demanding a work order (although that does help! ;)
 
 ### Dedicated Members of our Community
-A Bernoullian think outside of their job, 
+A Bernoullian thinks beyond the project at hand. We believe in the awesome power of the web, and work actively to push it forward. You can find us contributing to open-source, filing browser bug reports, writing blogs, and attending meetups.
