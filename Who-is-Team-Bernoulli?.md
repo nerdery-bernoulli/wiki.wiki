@@ -22,7 +22,7 @@ A Bernoullio refuses to be siloed. Even if we are on projects by ourself, we see
 We have strong opinions about our principles and the standard our work must reach, but we are also realistic about our business.  As engineers, we are inventors of time, using our resourcefulness and creativity to accomplish more with less.
 
 ### Driven by Curiosity and Insatiable Desire to Improve
-One of the things that drew a Bernoullio to this industry is its fast pace and infinite learning possibilities. They stay current on development, and learn new things constantly. They aren't bandwagoners though, and look at the newest shiny with a critical eye.  Bernoullios likes to try it themselves and make up their own minds.
+One of the things that drew a Bernoullio to this industry is its fast pace and infinite learning possibilities. They stay current on development, and learn new things constantly. We aren't close minded - we don't jump on the latest bandwagon or reject new things offhand. Bernoullios likes to try it themselves and make up their own minds.
  
 ### Dedicated Members of our Community
 A Bernoullio thinks beyond the project at hand. We believe in the awesome power of the web, and work actively to push it forward. You can find us contributing to open-source, filing browser bug reports, writing blogs, and attending meetups.
