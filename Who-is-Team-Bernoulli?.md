@@ -12,7 +12,7 @@ Team Bernoulli will be the best client-side development team at The Nerdery, adm
 ### High Standards
 We're damn good at what we do, and are proud of it. We care about working with clients to create the best solutions for their problems. We constantly revisit, refactor, and test our work to make it as mistake-free as possible. When we have ideas for how a project can be improved, we make it happen.
 
-### We Take Ownership
+### Ownership
 We don't jump into projects, whip out some statics, and peace out.  We own UX, integration, QA, deployment and maintenance. We're not developing for the short term - we're creating maintainable long-term solutions.
 
 ### Better Together
@@ -21,8 +21,8 @@ We refuse to be siloed. Even if we are on projects alone, we seek out opportunit
 ### Idealistic but Realistic
 We have strong opinions about our principles and are realistic about our business.  As engineers, we are inventors of time, using our resourcefulness and creativity to accomplish more with less.
 
-### Driven by Curiosity and Insatiable Desire to Improve
-One of the things that drew a Bernoullio to this industry is its fast pace and infinite learning possibilities. They stay current on development, and learn new things constantly. We aren't close minded - we don't jump on the latest bandwagon or reject new things offhand. Bernoullios likes to try it themselves and make up their own minds.
- 
-### Dedicated Members of our Community
-A Bernoullio thinks beyond the project at hand. We believe in the awesome power of the web, and work actively to push it forward. You can find us contributing to open-source, filing browser bug reports, writing blogs, and attending meetups.
+### Driven by Curiosity
+We like to try things ourselves and make up our own minds. We stay current on development trends, and learn new things constantly. But, we aren't close minded - we don't jump on the bandwagon or reject new ideas offhand.
+
+### Push the Web Forwards
+We think beyond the project at hand. We believe in the awesome power of the web. You can find us giving to the web communities we're passionate about,
