@@ -1,4 +1,8 @@
-Team Bernoulli is client-side web development with core skills in HTML, CSS, and JavaScript. The team is particularly skilled in Javascript, and is driven to constantly improve in this discipline. The team is also interested and experienced in UX and design, with most developers interested in or experienced with UX skills. Bernoulli developers are also experienced integrating their client-side code with backend technologies, primarily PHP-based frameworks such as Symfony or CMS' like Wordpress and Expression Engine.
+Team Bernoulli is:
+* A client-side web development team with core skills in HTML, CSS, and JavaScript
+* Skilled in Javascript, and  driven to constantly improve
+* Experienced and interested in UX and design
+* Experienced integrating client-side code with backend technologies, primarily PHP-based frameworks such as Symfony or CMS' like Wordpress and Expression Engine
 
 ## House Words
 
