@@ -6,8 +6,6 @@ Team Bernoulli is:
 
 ## House Words
 
-## Mission
-
 ## Vision
 Team Bernoulli will be the best client-side development team at The Nerdery, admired for their excellence in innovation, creativity, teamwork, hard work, and customer service.
 
