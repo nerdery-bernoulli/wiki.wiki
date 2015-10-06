@@ -27,4 +27,4 @@ We have strong opinions about our principles and are realistic about our busines
 We like to try things ourselves and make up our own minds. We stay current on development trends, and learn new things constantly. But, we aren't close minded - we don't jump on the bandwagon or reject new ideas offhand.
 
 ### Pushing the Web Forward
-We think beyond the project at hand. We believe in the awesome power of the web. You can find us giving to the web communities we're passionate about.
+We believe in the awesome power of the web and think beyond the project at hand.  You can find us giving back to the web communities we're passionate about.
