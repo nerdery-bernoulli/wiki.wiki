@@ -15,7 +15,7 @@ Team Bernoulli will be the best client-side development team at The Nerdery, adm
 We're damn good at what we do, and are proud of it. We care about working with clients to create the best solutions for their problems. We constantly revisit, refactor, and test our work to make it as mistake-free as possible. When we have ideas for how a project can be improved, we make it happen.
 
 ### Ownership
-We don't jump into projects, whip out some statics, and peace out.  We own UX, integration, QA, deployment and maintenance. We're not developing for the short term - we're creating maintainable long-term solutions.
+We don't jump into projects, whip out some statics, and peace out.  We own UX, integration, QA, deployment and maintenance. We're not developing for the short term - we create maintainable, long-term solutions.
 
 ### Better Together
 We refuse to be siloed. Even if we are on projects alone, we seek out opportunities to work together and learn from each other.  If a teammate is in need, one of us is always here to help, without demanding a work order.
