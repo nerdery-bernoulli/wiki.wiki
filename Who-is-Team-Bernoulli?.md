@@ -5,6 +5,7 @@ Team Bernoulli is:
 * Experienced integrating client-side code with backend technologies, primarily PHP-based frameworks such as Symfony or CMS' like Wordpress and Expression Engine
 
 ## House Words
+[Submit your ideas here](https://github.com/nerdery-bernoulli/wiki/issues/4)
 
 ## Vision
 Team Bernoulli will be the best client-side development team at The Nerdery, admired for their excellence in innovation, creativity, teamwork, hard work, and customer service.
