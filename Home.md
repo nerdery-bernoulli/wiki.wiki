@@ -24,7 +24,7 @@ We refuse to be siloed. Even if we are on projects alone, we seek out opportunit
 ### Idealistic but Realistic
 We have strong opinions about our principles and are realistic about our business.  As engineers, we are inventors of time, using our resourcefulness and creativity to accomplish more with less.
 
-### Driven by Curiosity
+### Culture of Curiosity
 We like to try things ourselves and make up our own minds. We stay current on development trends, and learn new things constantly. But, we aren't close minded - we don't jump on the bandwagon or reject new ideas offhand.
 
 ### Pushing the Web Forward
